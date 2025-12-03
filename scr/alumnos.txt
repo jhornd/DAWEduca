@@ -1,3 +1,5 @@
 daniel
 angel
 manuel
+secretaria
+direccion
